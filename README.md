@@ -11,7 +11,7 @@ The SaaS Tool App is a modern and responsive web application designed to provide
 - Scalable architecture for future enhancements
 # 2: Tech Stack
 - HTML
-- CSS
+- Tailwind CSS
 - JavaScript
 - React.js
 # 3: Purpose
